@@ -1,0 +1,10 @@
+{
+  "name": "escape-in-60",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser arcade maze game",
+  "scripts": {
+    "test": "node tests/maze.test.js"
+  }
+}
